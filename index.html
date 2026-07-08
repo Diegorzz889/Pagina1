@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego - Acompañamiento y Escucha Activa</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Contenedor del folleto */
+        .folleto-container {
+            background-color: #ffffff;
+            max-width: 480px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            text-align: center;
+            border: 1px solid #e1e8ed;
+        }
+
+        /* Encabezado Profesional */
+        .header {
+            background-color: #002d62; /* Azul Marino Profesional */
+            color: #ffffff;
+            padding: 45px 25px;
+            position: relative;
+        }
+
+        /* Línea dorada sutil en el encabezado */
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: #c5a059; /* Dorado Profesional */
+            border-radius: 2px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: 0.5px;
+        }
+
+        .header p {
+            margin: 18px 0 0;
+            font-size: 16px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        /* Cuerpo del contenido */
+        .content {
+            padding: 35px 30px;
+            color: #2c3e50;
+        }
+
+        .intro-text {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 28px;
+            color: #4a5568;
+        }
+
+        .intro-text .nombre-diego {
+            color: #002d62;
+            font-weight: 700;
+        }
+
+        .ubicacion-tag {
+            display: inline-block;
+            background-color: #e1e8ed;
+            color: #002d62;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+
+        /* Lista de servicios */
+        .features {
+            text-align: left;
+            margin: 0 0 25px 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .features li {
+            font-size: 15px;
+            margin-bottom: 16px;
+            padding-left: 35px;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        /* Iconos Dorados */
+        .features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #c5a059;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* Caja de precio Profesional */
+        .price-tag {
+            background-color: #f7f9fc;
+            border: 2px solid #e1e8ed;
+            padding: 18px;
+            margin: 25px 0;
+            border-radius: 8px;
+            font-size: 19px;
+            color: #002d62;
+            font-weight: 700;
+        }
+
+        /* Caja de aclaración importante */
+        .disclaimer {
+            background-color: #fef8f0;
+            border-left: 5px solid #d4a017;
+            padding: 15px;
+            margin: 28px 0;
+            border-radius: 0 8px 8px 0;
+            text-align: left;
+        }
+
+        .disclaimer p {
+            margin: 0;
+            font-size: 14px;
+            color: #744210;
+            line-height: 1.5;
+        }
+
+        .disclaimer strong {
+            display: block;
+            margin-bottom: 6px;
+            color: #9c4221;
+        }
+
+        /* Pie de página y contacto */
+        .footer {
+            background-color: #ffffff;
+            padding: 35px 25px;
+            border-top: 1px solid #eeeeee;
+        }
+
+        /* Botón de WhatsApp profesional */
+        .btn-contacto {
+            display: inline-block;
+            background-color: #c5a059; /* Dorado Profesional */
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(197, 160, 89, 0.2);
+        }
+
+        .btn-contacto:hover {
+            background-color: #a68549;
+            box-shadow: 0 6px 15px rgba(197, 160, 89, 0.3);
+            transform: translateY(-1px);
+        }
+
+        .contact-info {
+            margin-top: 25px;
+            font-size: 15px;
+            color: #002d62;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="folleto-container">
+        <div class="header">
+            <h1>¿Buscas compañía o un oído atento?</h1>
+            <p>Brindo apoyo, conversaciones amenas y asistencia en actividades del día a día.</p>
+        </div>
+
+        <div class="content">
+            <p class="intro-text">
+                En el día a día, contar con alguien de confianza marca la diferencia. Soy <span class="nombre-diego">Diego</span>, residente de <strong>San Lucas Sacatepéquez</strong>, y te ofrezco mi tiempo, respeto y atención para acompañarte a ti o a tus seres queridos en lo que necesiten.
+            </p>
+
+            <ul class="features">
+                <li><strong>Acompañamiento a personas mayores:</strong> Paseos tranquilos, caminatas y compañía de calidad.</li>
+                <li><strong>Apoyo en mandados:</strong> Asistencia segura para ir a la tienda, hacer las compras del súper o realizar diligencias locales.</li>
+                <li><strong>Escucha activa y empática:</strong> Un espacio seguro, confidencial y sin prejuicios para conversar, desahogarse o simplemente charlar de tus temas favoritos.</li>
+                <li><strong>Modalidad flexible:</strong> Apoyo presencial en la zona o de forma virtual para las sesiones de conversación.</li>
+            </ul>
+
+            <div class="price-tag">
+                💰 Mi Tarifa: Q40.00 – Q60.00 por hora
+            </div>
+
+            <div class="disclaimer">
+                <strong>⚠️ Nota importante:</strong>
+                <p>No soy psicólogo, terapeuta ni enfermero profesional. Mi servicio se enfoca exclusivamente en brindar compañía, asistencia logística en mandados diarios, empatía y escucha atenta.</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <a href="https://wa.me/50249761917" class="btn-contacto">Contactar por WhatsApp</a>
+            <div class="contact-info">
+                <p>📍 Ubicación: San Lucas Sacatepéquez</p>
+                <p>📞 Teléfono / WhatsApp: <br>+502 49761917 </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
